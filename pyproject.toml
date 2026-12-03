@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vpc-egress-filter"
+version = "0.1.0"
+description = "Strict domain allow-listing with private endpoint routing and DNS sinkholing."
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+include = ["egress*"]

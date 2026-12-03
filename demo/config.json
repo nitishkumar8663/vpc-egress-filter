@@ -1,0 +1,12 @@
+{
+    "allow_list": [
+        {"domain": "google.com", "subdomain": true},
+        {"domain": "example.com", "subdomain": false}
+    ],
+    "private_route": {
+        "github.com": "198.51.100.1",
+        "stackoverflow.com": "198.51.100.2"
+    },
+    "sinkhole_ip": "0.0.0.0",
+    "ip_allow_list": []
+}
